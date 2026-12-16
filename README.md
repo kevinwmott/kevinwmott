@@ -9,7 +9,7 @@ U.S. Army officer transitioning to the private sector in 2027. I work where AI, 
 - Python automation, API integrations, and CRM data tooling for B2B sales teams
 
 **What I'm building**
-- **[Law-of-war AI evaluation set](https://github.com/kevinwmott/law-of-war-ai-eval)** (in progress): test questions and scoring rubrics, built from public sources, that measure how AI models handle law of armed conflict questions
+- **[Law-of-war AI evaluation set](https://github.com/kevinwmott/law-of-war-ai-eval)**: test questions and scoring rubrics, built from public sources, that measure how AI models handle law of armed conflict questions
 - **[DoD contract spending pipeline](https://github.com/kevinwmott/dod-contract-spending)**: 4.4 million contract actions ($492B) from USAspending.gov, checked against the source and shown in a Databricks dashboard
 
 **Tools:** Python, SQL, Databricks, Claude API, MCP, REST APIs, Make.com, Attio, GoHighLevel
